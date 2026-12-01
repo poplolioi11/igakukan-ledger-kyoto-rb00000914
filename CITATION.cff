@@ -1,0 +1,41 @@
+{
+  "cff-version": "1.2.0",
+  "message": "Cite the archived release and identify the source canvas and column.",
+  "type": "dataset",
+  "title": "醫學館諸入用小譯帳（京都大學藏本）影像索引與草書辨讀 / Igakukan sho-nyūyō koyakechō: Image index and draft transcription",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "version": "0.1.0",
+  "date-released": "2026-12-02",
+  "repository-code": "https://github.com/poplolioi11/igakukan-ledger-kyoto-rb00000914",
+  "url": "https://github.com/poplolioi11/igakukan-ledger-kyoto-rb00000914",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "醫學史",
+    "History of Medicine",
+    "日本醫學史",
+    "History of Japanese Medicine",
+    "江戶時代",
+    "Edo Period",
+    "醫療行政",
+    "Medical Administration",
+    "會計史",
+    "History of Accounting",
+    "帳簿",
+    "Account Books",
+    "醫學教育",
+    "Medical Education",
+    "醫學館",
+    "Igakukan",
+    "幕府",
+    "Tokugawa Shogunate",
+    "醫學館諸入用小譯帳",
+    "医学館諸入用小訳帳"
+  ],
+  "doi": "10.5281/zenodo.24725679"
+}
